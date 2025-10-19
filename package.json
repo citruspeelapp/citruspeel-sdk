@@ -1,0 +1,45 @@
+{
+  "name": "@citruspeelapp/client",
+  "version": "1.0.1",
+  "description": "Official JavaScript SDK for CitrusPeel headless CMS",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/citruspeelapp/citruspeel-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/citruspeel/client-sdk/issues"
+  },
+  "homepage": "https://www.citruspeel.app",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "cms",
+    "headless",
+    "api",
+    "client",
+    "citruspeel",
+    "graphql"
+  ],
+  "author": "CitrusPeel",
+  "license": "MIT",
+  "dependencies": {
+    "graphql": "^16.8.1",
+    "graphql-request": "^6.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "jest": "^29.7.0",
+    "typescript": "^5.3.0"
+  }
+}
